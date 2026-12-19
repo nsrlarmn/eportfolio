@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Nasrullah bin Arman | CSA30203 e-Portfolio</title>
+    <meta name="description" content="Individual e-Portfolio for CSA30203 Special Topics in Computer Network Security: career exploration towards Secure Software Development.">
+
+    <!-- Free Google Fonts. If you are offline, the site falls back to your system font (still looks fine). -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- If JavaScript is switched off, skip the intro and show everything -->
+    <noscript><style>.intro{display:none} body.is-loading{overflow:auto} .reveal,[data-anim]{opacity:1;transform:none}</style></noscript>
+</head>
+<body class="is-loading">
+
+<!-- ==========================================================
+     0. INTRO SCREEN
+     A short cinematic welcome. It closes by itself after a few
+     seconds, or straight away when "Skip intro" is pressed.
+     The landscape is drawn with SVG, so no extra image is needed.
+     ========================================================== -->
+<div class="intro" id="intro" aria-label="Welcome screen">
+    <div class="intro-scene" aria-hidden="true">
+        <!-- WANT YOUR OWN PHOTO? Put a landscape photo named intro.jpg next to index.html,
+             then remove the comment marks around the line below. It will sit on top of the drawing. -->
+        <!-- <img class="intro-photo" src="intro.jpg" alt=""> -->
+
+        <svg class="intro-svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+            <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#050a1c"/>
+                    <stop offset="0.55" stop-color="#16295c"/>
+                    <stop offset="0.85" stop-color="#5a7fc9"/>
+                    <stop offset="1" stop-color="#b9cdf2"/>
+                </linearGradient>
+                <radialGradient id="glow" cx="0.5" cy="0.62" r="0.35">
+                    <stop offset="0" stop-color="#dbe7ff" stop-opacity="0.9"/>
+                    <stop offset="1" stop-color="#dbe7ff" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#c9d8f5" stop-opacity="0"/>
+                    <stop offset="1" stop-color="#c9d8f5" stop-opacity="0.55"/>
+                </linearGradient>
+            </defs>
+
+            <!-- sky and light behind the mountain -->
+            <rect width="1600" height="900" fill="url(#sky)"/>
+            <rect width="1600" height="900" fill="url(#glow)"/>
+
+            <!-- stars -->
+            <g class="stars" fill="#fff">
+                <circle cx="180" cy="90" r="1.4"/><circle cx="320" cy="160" r="1"/><circle cx="470" cy="60" r="1.6"/>
+                <circle cx="610" cy="130" r="1"/><circle cx="760" cy="50" r="1.2"/><circle cx="905" cy="120" r="1.5"/>
+                <circle cx="1040" cy="70" r="1"/><circle cx="1180" cy="150" r="1.3"/><circle cx="1330" cy="80" r="1.1"/>
+                <circle cx="1460" cy="140" r="1.5"/><circle cx="260" cy="230" r="0.9"/><circle cx="1240" cy="240" r="0.9"/>
+            </g>
+
+            <!-- far mountains -->
+            <path class="mtn mtn-far" fill="#3b5590" d="M0 600 L170 470 L300 530 L460 400 L600 500 L720 430 L800 380 L900 440 L1040 360 L1180 470 L1320 420 L1460 500 L1600 440 L1600 900 L0 900 Z"/>
+            <!-- main snowy mountain -->
+            <g class="mtn mtn-main">
+                <path fill="#26407a" d="M300 700 L620 420 L740 330 L800 290 L860 330 L980 420 L1300 700 Z"/>
+                <path fill="#e9f0ff" d="M740 330 L800 290 L860 330 L835 350 L815 335 L795 362 L770 342 L752 360 Z"/>
+                <path fill="#c3d3f2" opacity="0.6" d="M800 290 L860 330 L980 420 L900 400 L860 360 Z"/>
+            </g>
+            <!-- mist -->
+            <rect class="mist" x="0" y="560" width="1600" height="200" fill="url(#mist)"/>
+            <!-- near hills -->
+            <path class="mtn mtn-near" fill="#0f1d40" d="M0 720 C200 650 380 690 560 660 C720 635 880 690 1040 660 C1220 625 1400 680 1600 650 L1600 900 L0 900 Z"/>
+
+            <!-- trees framing the left and right edges -->
+            <g class="trees" fill="#060b1a">
+                <path d="M0 900 L0 240 C60 260 120 330 150 420 C170 480 140 560 190 640 C220 690 200 780 260 900 Z"/>
+                <path d="M1600 900 L1600 220 C1540 250 1480 320 1450 410 C1430 470 1470 560 1410 640 C1380 690 1400 790 1340 900 Z"/>
+                <path d="M0 260 C120 200 240 160 330 90 C380 50 420 10 440 0 L0 0 Z" opacity="0.9"/>
+                <path d="M1600 240 C1480 190 1360 150 1270 80 C1220 40 1190 10 1170 0 L1600 0 Z" opacity="0.9"/>
+            </g>
+
+            <!-- rock and a person seen from behind, looking at the mountain -->
+            <g class="person" fill="#050914">
+                <path d="M640 900 C660 810 720 780 800 776 C880 780 940 810 960 900 Z"/>
+                <circle cx="800" cy="626" r="17"/>
+                <path d="M772 650 C780 642 820 642 828 650 L840 700 L834 742 L822 744 L818 784 L806 784 L802 748 L798 748 L794 784 L782 784 L778 744 L766 742 L760 700 Z"/>
+            </g>
+        </svg>
+    </div>
+
+    <div class="intro-content">
+        <p class="intro-kicker">CSA30203 Special Topics in Computer Network Security</p>
+        <h1 class="intro-title">Muhammad Nasrullah bin Arman</h1>
+        <p class="intro-sub">Individual e-Portfolio &middot; Towards Secure Software Development</p>
+        <button class="btn btn-primary intro-enter" type="button" data-close-intro>Enter Portfolio</button>
+    </div>
+
+    <button class="intro-skip" type="button" data-close-intro>Skip intro &rarr;</button>
+</div>
+
+
+<!-- ==========================================================
+     ANIMATED TOPOGRAPHIC BACKGROUND
+     A <canvas> fixed behind all dark sections. script.js draws
+     the moving contour lines on it.
+     ========================================================== -->
+<canvas class="topo" id="topo" aria-hidden="true"></canvas>
+
+
+<!-- ==========================================================
+     FLOATING NAVIGATION (rounded pill at the top)
+     ========================================================== -->
+<header class="site-header">
+    <nav class="pill-nav" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Back to top">N<span>.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#careers" class="nav-link">Careers</a></li>
+            <li><a href="#future" class="nav-link">Future</a></li>
+            <li><a href="#skills" class="nav-link">Skills &amp; Plan</a></li>
+            <li><a href="#reflection" class="nav-link">Reflection</a></li>
+            <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+            <li><a href="#evidence" class="nav-link">Evidence</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Full menu for phones and tablets: lists all eight assignment sections -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+        <a href="#home">Home</a>
+        <a href="#about"><b>A</b> Academic Background</a>
+        <a href="#careers"><b>B</b> Career Exploration</a>
+        <a href="#selected"><b>C</b> Selected Career</a>
+        <a href="#future"><b>D</b> Future Prospects</a>
+        <a href="#skills"><b>E</b> Skills &amp; Gaps</a>
+        <a href="#plan"><b>F</b> Development Plan</a>
+        <a href="#reflection"><b>G</b> Reflection</a>
+        <a href="#evidence"><b>H</b> Evidence &amp; References</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </div>
+</header>
+
+<!-- Section rail A to H (shows on wide screens, highlights where you are) -->
+<nav class="section-rail" aria-label="Assignment sections">
+    <a href="#about" data-rail="about" title="A. Academic Background">A</a>
+    <a href="#careers" data-rail="careers" title="B. Career Exploration">B</a>
+    <a href="#selected" data-rail="selected" title="C. Selected Career">C</a>
+    <a href="#future" data-rail="future" title="D. Future Prospects">D</a>
+    <a href="#skills" data-rail="skills" title="E. Skills and Gaps">E</a>
+    <a href="#plan" data-rail="plan" title="F. Development Plan">F</a>
+    <a href="#reflection" data-rail="reflection" title="G. Reflection">G</a>
+    <a href="#evidence" data-rail="evidence" title="H. Evidence and References">H</a>
+</nav>
+
+
+<main>
+
+<!-- ==========================================================
+     HOME / HERO
+     ========================================================== -->
+<section id="home" class="hero dark">
+    <div class="container hero-grid">
+        <div class="hero-text">
+            <p class="hero-hello" data-anim="up">Hi, I'm</p>
+            <h1 class="hero-name" data-anim="up" style="--d:.1s">Muhammad Nasrullah <span>bin Arman</span></h1>
+            <p class="hero-tagline" data-anim="up" style="--d:.2s">Software Development Student at UniSZA &middot; Aspiring Secure Software Developer</p>
+            <p class="hero-intro" data-anim="up" style="--d:.3s">I enjoy building complete systems from scratch, on the web with PHP and MySQL and on mobile with Flutter and Firebase. My goal is to make sure the software I build is secure, because a system is only as good as the trust people put in it.</p>
+            <div class="hero-actions" data-anim="up" style="--d:.4s">
+                <a href="#about" class="btn btn-primary">Explore My Journey</a>
+                <a href="#portfolio" class="btn btn-ghost">View Projects</a>
+            </div>
+        </div>
+
+        <div class="hero-photo" data-anim="zoom" style="--d:.25s">
+            <div class="photo-ring"></div>
+            <!-- Your profile picture: keep me.png next to index.html -->
+            <img src="me.png" alt="Portrait of Muhammad Nasrullah bin Arman" width="420" height="520">
+            <span class="photo-badge">&#128274; Secure by design</span>
+        </div>
+    </div>
+
+    <a href="#about" class="scroll-hint" aria-label="Scroll to About">
+        <span></span>
+    </a>
+</section>
+
+
+<!-- ==========================================================
+     A. ACADEMIC BACKGROUND, INTERESTS AND CAREER DIRECTION
+     ========================================================== -->
+<section id="about" class="section dark">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="section-label">Section A</span>
+            <h2>My Academic Background, Interests and Career Direction</h2>
+            <p class="lead">I am Muhammad Nasrullah bin Arman (Nasrul), a Software Development student at Universiti Sultan Zainal Abidin (UniSZA). I enjoy building complete systems from scratch, and my goal is to make sure the software I build is secure, because a system is only as good as the trust people put in it.</p>
+        </div>
+
+        <!-- Two timeline columns, like the reference design -->
+        <div class="timeline-cols">
+            <div class="timeline-col reveal">
+                <h3 class="col-title">Education</h3>
+                <ol class="timeline">
+                    <li>
+                        <span class="tl-dot"></span>
+                        <div class="tl-card">
+                            <span class="tl-tag">Current &middot; Semester 5</span>
+                            <h4>Universiti Sultan Zainal Abidin (UniSZA)</h4>
+                            <p><strong>Programme:</strong> Software Development</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="tl-dot"></span>
+                        <div class="tl-card">
+                            <span class="tl-tag">Relevant course</span>
+                            <h4>CSA30203 Special Topics in Computer Network Security</h4>
+                            <p>Showed me how attacks reach applications over the network.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="tl-dot"></span>
+                        <div class="tl-card">
+                            <span class="tl-tag">Self-learning</span>
+                            <h4>Quantum computing</h4>
+                            <p>I study it on my own through YouTube and websites, especially how it will change the way data is protected.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="timeline-col reveal" style="--d:.15s">
+                <h3 class="col-title">Project Experience</h3>
+                <ol class="timeline">
+                    <li>
+                        <span class="tl-dot"></span>
+                        <div class="tl-card">
+                            <span class="tl-tag">Team project &middot; PHP, MySQL</span>
+                            <h4>KariGo</h4>
+                            <p>A Malaysian freelance marketplace where freelancers find jobs and clients hire them, built with my team using PHP and MySQL.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="tl-dot"></span>
+                        <div class="tl-card">
+                            <span class="tl-tag">Mobile app &middot; Flutter, Firebase</span>
+                            <h4>Campus Side Hustle Hub</h4>
+                            <p>A mobile marketplace where students offer side services, with Firebase Authentication and an admin dashboard for reports.</p>
+                        </div>
+                    </li>
+                </ol>
+                <a href="#portfolio" class="text-link">See both projects in the Portfolio &rarr;</a>
+            </div>
+        </div>
+
+        <!-- Interests and objectives -->
+        <div class="card-grid two">
+            <article class="glass-card reveal">
+                <h3>Areas of Interest</h3>
+                <ul class="check-list">
+                    <li><strong>Software development:</strong> building web and mobile systems from start to finish.</li>
+                    <li><strong>Network security:</strong> how attacks reach applications over the network, and how code can stop them.</li>
+                    <li><strong>Secure coding:</strong> writing code that resists common attacks such as SQL injection.</li>
+                    <li><strong>Application security:</strong> authentication, access control and abuse reporting.</li>
+                    <li><strong>Data protection:</strong> keeping users' personal information private and safe.</li>
+                </ul>
+            </article>
+
+            <article class="glass-card reveal" style="--d:.1s">
+                <h3>Personal Interests and Learning</h3>
+                <ul class="check-list">
+                    <li><strong>Quantum computing:</strong> I study it on my own through YouTube and websites, especially how it will change the way data is protected.</li>
+                    <li><strong>Hands-on building:</strong> I learn best by building real projects, such as KariGo and Campus Side Hustle Hub.</li>
+                </ul>
+                <h3 class="mt">Career Objectives</h3>
+                <ul class="check-list">
+                    <li><strong>Short term:</strong> learn secure coding and security testing, apply them to my own projects, and secure an industrial training placement in a software or security team.</li>
+                    <li><strong>Long term:</strong> work as a Secure Software Developer, then grow into an application security specialist.</li>
+                </ul>
+            </article>
+        </div>
+
+        <!-- Skills -->
+        <div class="card-grid two">
+            <article class="glass-card reveal">
+                <h3>Technical Skills</h3>
+                <ul class="skill-tags">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>PHP</li>
+                    <li>MySQL</li>
+                    <li>Flutter (Dart)</li>
+                    <li>Firebase</li>
+                    <li>Visual Studio Code</li>
+                </ul>
+            </article>
+
+            <article class="glass-card reveal" style="--d:.1s">
+                <h3>Personal Skills</h3>
+                <ul class="check-list">
+                    <li><strong>Self-learning:</strong> I study quantum computing on my own through YouTube and websites.</li>
+                    <li><strong>Problem solving:</strong> while building KariGo, I traced bugs step by step until I found the cause and fixed them.</li>
+                    <li><strong>Time management:</strong> I completed KariGo before the deadline while handling other assignments.</li>
+                    <li><strong>Teamwork:</strong> I worked with my teammates on KariGo and we divided the tasks between us.</li>
+                </ul>
+            </article>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     STATISTICS (glass cards)
+     Every number here is a real count from this portfolio.
+     ========================================================== -->
+<section id="stats" class="section dark stats-section" aria-label="Portfolio in numbers">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-card reveal">
+                <span class="stat-num" data-count="2">0</span>
+                <span class="stat-label">Projects built</span>
+            </div>
+            <div class="stat-card reveal" style="--d:.08s">
+                <span class="stat-num" data-count="3">0</span>
+                <span class="stat-label">Security careers explored</span>
+            </div>
+            <div class="stat-card reveal" style="--d:.16s">
+                <span class="stat-num" data-count="10">0</span>
+                <span class="stat-label">Malaysian job ads analysed</span>
+            </div>
+            <div class="stat-card reveal" style="--d:.24s">
+                <span class="stat-num" data-count="32">0</span>
+                <span class="stat-label">References cited</span>
+            </div>
+            <!-- FILL IN: change "?" below to the number of Coursera certificates you have
+                 (for example data-count="3" and 0 inside), and remove the class "is-placeholder". -->
+            <div class="stat-card reveal is-placeholder" style="--d:.32s">
+                <span class="stat-num">?</span>
+                <span class="stat-label">Coursera certificates (to add)</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     B. CAREER EXPLORATION
+     Three career cards (one per career), a comparison table,
+     and a short analysis. Icons are inline SVG (defined once
+     in the <svg class="icon-sprite"> block below, then reused
+     with <use href="#i-...">).
+     ========================================================== -->
+<section id="careers" class="section dark">
+
+    <!-- Icon library: each <symbol> is one icon. Hidden; only used by <use>. -->
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-code-shield" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 9l-2.5 3 2.5 3M14 9l2.5 3-2.5 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-bug-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10.5 7.5v6M8 9h5M8 12h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+        <symbol id="i-pipeline" viewBox="0 0 24 24"><path d="M6.5 8C4 8 2.5 10 2.5 12s1.5 4 4 4c3.5 0 7.5-8 11-8 2.5 0 4 2 4 4s-1.5 4-4 4c-3.5 0-7.5-8-11-8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+        <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 7V5a1 1 0 011-1h4a1 1 0 011 1v2M3 13h18" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+        <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="9.5" y="9.5" width="5" height="5" fill="currentColor"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+        <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6.5 9.5l3 2.5-3 2.5M12 15h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="5" cy="19" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="19" cy="19" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v4.5M12 12l-5.5 5M12 12l5.5 5" stroke="currentColor" stroke-width="1.8"/></symbol>
+        <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M16 5.2a3 3 0 010 5.6M18 14.8c1.8.6 3 2.4 3 4.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5l8-2v18M12 8h8v13M2 21h20M7.5 8h1M7.5 12h1M7.5 16h1M15.5 12h1M15.5 16h1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-steps" viewBox="0 0 24 24"><path d="M3 20h5v-5h5v-5h5V5h3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </svg>
+
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="section-label">Section B</span>
+            <h2>Career Exploration</h2>
+            <p class="lead">I explored three security-related computing careers that build on a Software Development degree. Each profile is based on real Malaysian job advertisements (Evidence E1 to E10, read on 15 December 2026), official certification bodies and labour-market data.</p>
+        </div>
+
+        <!-- Quick overview: click a mini card to jump to the full card -->
+        <div class="career-overview">
+            <a class="ov-card reveal" href="#career-ssd">
+                <svg class="ov-icon"><use href="#i-code-shield"/></svg>
+                <span class="ov-name">Secure Software Developer</span>
+                <span class="ov-focus">Builds security into the code</span>
+            </a>
+            <a class="ov-card reveal" href="#career-appsec" style="--d:.08s">
+                <svg class="ov-icon"><use href="#i-bug-search"/></svg>
+                <span class="ov-name">Application Security Engineer</span>
+                <span class="ov-focus">Tests and reviews applications for flaws</span>
+            </a>
+            <a class="ov-card reveal" href="#career-devsecops" style="--d:.16s">
+                <svg class="ov-icon"><use href="#i-pipeline"/></svg>
+                <span class="ov-name">DevSecOps Engineer</span>
+                <span class="ov-focus">Secures the build pipeline and cloud infrastructure</span>
+            </a>
+        </div>
+
+
+        <!-- ===================== CAREER CARD 1 ===================== -->
+        <article class="career-card reveal" id="career-ssd">
+            <header class="cc-head">
+                <svg class="cc-icon"><use href="#i-code-shield"/></svg>
+                <div>
+                    <span class="cc-num">Career 1</span>
+                    <h3>Secure Software Developer</h3>
+                    <p>Also advertised in Malaysia as "Software Engineer" for security products (E1) or "Security Engineer" that combines coding with security (E2).</p>
+                </div>
+                <ul class="cc-badges">
+                    <li class="good">Open to fresh graduates (E1, E3)</li>
+                    <li>0 to 2 years (E1)</li>
+                </ul>
+            </header>
+
+            <div class="cc-grid">
+                <div class="cc-item span-2">
+                    <h4><svg><use href="#i-briefcase"/></svg>Job description and main responsibilities</h4>
+                    <p>A Secure Software Developer designs and writes software with security built in from the start, rather than added after release.</p>
+                    <ul>
+                        <li>Build features such as authentication, encryption and audit logging securely (CyberSecurityGuide, 2026).</li>
+                        <li>Fix vulnerabilities found by static analysis, code review and penetration tests (CyberSecurityGuide, 2026).</li>
+                        <li>Add security checks to CI/CD and take part in threat modelling before features are built.</li>
+                        <li>Write clean, testable code for security products (E1) and follow a Secure SDLC (E3).</li>
+                    </ul>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-cap"/></svg>Educational qualifications</h4>
+                    <ul>
+                        <li>Bachelor's degree in Computer Science, Software Engineering or IT (E1 to E3); E1 also asks for a CGPA of 3.0 or above.</li>
+                        <li>Entry certifications: CompTIA Security+ (CompTIA, n.d.) or ISC2 Certified in Cybersecurity (ISC2, n.d.-b).</li>
+                        <li>Specialist certifications: ISC2 CSSLP, which needs four years of experience, one of which a relevant degree can cover (ISC2, n.d.-a); EC-Council CASE (EC-Council, n.d.).</li>
+                    </ul>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-chip"/></svg>Essential technical skills</h4>
+                    <ul>
+                        <li>OWASP Top 10 and secure coding practices (OWASP Foundation, 2025).</li>
+                        <li>API design, Git, code review and CI/CD; cloud basics on AWS or Azure; applied cryptography (CyberSecurityGuide, 2026).</li>
+                        <li>Networking and Linux fundamentals (E2); SQL and NoSQL databases (E3).</li>
+                    </ul>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-terminal"/></svg>Programming languages and security tools</h4>
+                    <p><b>Languages:</b> Python, C/C++, JavaScript or Ruby (E1); Python, C# or PowerShell (E3); Java and PHP are also common for web systems.</p>
+                    <p><b>Tools:</b> Git and Azure DevOps (E3); static analysis (SAST) tools for finding flaws in code (CyberSecurityGuide, 2026).</p>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-trend"/></svg>Career opportunities and future demand</h4>
+                    <p>Of the three careers, this is the one Malaysian employers open to new graduates (E1, E3). In the United States, employment of software developers, quality assurance analysts and testers is projected to grow 10 percent from 2025 to 2035, and the Bureau of Labor Statistics notes that security concerns could increase demand for developers who create security software (U.S. Bureau of Labor Statistics [BLS], 2026a).</p>
+                </div>
+
+                <div class="cc-item span-2 net">
+                    <h4><svg><use href="#i-network"/></svg>Contribution to network and information security</h4>
+                    <p>Most attacks reach an organisation through network-facing applications: login pages, APIs and database queries. Injection (A05:2025) and Broken Access Control (A01:2025) are exploited remotely over the network (OWASP Foundation, 2025). A Secure Software Developer removes these weaknesses at the source by using parameterised queries, server-side access checks and TLS for every connection, so the application itself becomes part of the network's defence. Under a Zero Trust model, the application must check identity on every request instead of trusting its network location (Rose et al., 2020).</p>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-people"/></svg>Personal and professional skills</h4>
+                    <p>Problem solving under pressure, communication and teamwork (E1); self-motivation (E3).</p>
+                </div>
+                <div class="cc-item">
+                    <h4><svg><use href="#i-building"/></svg>Possible industries</h4>
+                    <p>Cybersecurity product companies, telecommunications, consulting, banking and fintech, government.</p>
+                </div>
+                <div class="cc-item span-2">
+                    <h4><svg><use href="#i-steps"/></svg>Career progression</h4>
+                    <p class="path">Junior Developer &rarr; Secure Software Developer &rarr; Senior Developer / Security Champion &rarr; AppSec Engineer &rarr; Security Architect (CyberSecurityGuide, 2026; Wiz, 2025).</p>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- ===================== CAREER CARD 2 ===================== -->
+        <article class="career-card reveal" id="career-appsec">
+            <header class="cc-head">
+                <svg class="cc-icon"><use href="#i-bug-search"/></svg>
+                <div>
+                    <span class="cc-num">Career 2</span>
+                    <h3>Application Security (AppSec) Engineer</h3>
+                    <p>Advertised as Application Security Engineer; Specialist, Application Security; or Lead AppSec Engineer (E4 to E7).</p>
+                </div>
+                <ul class="cc-badges">
+                    <li>Usually 3 to 7 years (E4, E6, E7)</li>
+                </ul>
+            </header>
+
+            <div class="cc-grid">
+                <div class="cc-item span-2">
+                    <h4><svg><use href="#i-briefcase"/></svg>Job description and main responsibilities</h4>
+                    <p>An AppSec Engineer protects an organisation's applications by finding, testing and helping developers fix security flaws across the whole development lifecycle.</p>
+                    <ul>
+                        <li>Threat modelling and design reviews for features such as payments (E4).</li>
+                        <li>Running SAST, DAST and SCA tools in CI/CD, and manual code audits (E4, E7).</li>
+                        <li>Security testing of web and mobile apps and APIs, and tracking fixes to closure (E6).</li>
+                        <li>Defining secure coding standards, mentoring developers and supporting SOC 2, ISO 27001 and PCI-DSS audits (E4, E7).</li>
+                    </ul>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-cap"/></svg>Educational qualifications</h4>
+                    <ul>
+                        <li>Degree in Computer Science, Information Security or a related field (E6, E7).</li>
+                        <li>Preferred certifications: OSCP, OSWE or GIAC GWAPT (E6); GIAC GWEB, which covers web, API, OAuth, OpenID Connect and JWT security (GIAC, n.d.); Burp Suite Certified Practitioner, with free training in the Web Security Academy (PortSwigger, n.d.).</li>
+                    </ul>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-chip"/></svg>Essential technical skills</h4>
+                    <ul>
+                        <li>OWASP Top 10 and SANS Top 25; threat modelling (E4, E5).</li>
+                        <li>Web, mobile and API penetration testing (E6).</li>
+                        <li>OAuth, SAML and OpenID Connect; Docker and Kubernetes (E7).</li>
+                    </ul>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-terminal"/></svg>Programming languages and security tools</h4>
+                    <p><b>Languages:</b> Java Spring Boot, Node.js or Go (E4); Python and Bash for scripting (E6).</p>
+                    <p><b>Tools:</b> Burp Suite, OWASP ZAP, SonarQube, Checkmarx and Snyk (E4, E7); Frida and MobSF for mobile apps (E6).</p>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-trend"/></svg>Career opportunities and future demand</h4>
+                    <p>Malaysian digital banks, fintech companies and e-wallets are hiring for this role (E4 to E6). A JobStreet Malaysia search for "application security engineer" returned 1,026 advertisements, although many of the first results were SOC, penetration testing and network roles (JobStreet Malaysia, 2026). In the United States, the closest category, information security analysts, is projected to grow 21 percent from 2025 to 2035, much faster than the average for all occupations (BLS, 2026b).</p>
+                </div>
+
+                <div class="cc-item span-2 net">
+                    <h4><svg><use href="#i-network"/></svg>Contribution to network and information security</h4>
+                    <p>An AppSec Engineer finds vulnerabilities in web applications, mobile apps and APIs before attackers can exploit them over the network. Through threat modelling and tools such as DAST scanners, which attack a running application the same way a remote attacker would, the role reduces the attack surface that an organisation exposes to the internet. It also supports information security governance by producing the evidence needed for SOC 2, ISO 27001 and PCI-DSS audits (E7).</p>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-people"/></svg>Personal and professional skills</h4>
+                    <p>Mentoring and running workshops (E4); analytical and stakeholder management skills (E5); working with development and QA teams (E6, E7).</p>
+                </div>
+                <div class="cc-item">
+                    <h4><svg><use href="#i-building"/></svg>Possible industries</h4>
+                    <p>Digital banks, fintech, e-wallets, global IT services.</p>
+                </div>
+                <div class="cc-item span-2">
+                    <h4><svg><use href="#i-steps"/></svg>Career progression</h4>
+                    <p class="path">AppSec Analyst &rarr; AppSec Engineer &rarr; Senior AppSec Engineer / Security Architect &rarr; AppSec Lead or Manager (Wiz, 2025). Most ads ask for 3 to 7 years of experience.</p>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- ===================== CAREER CARD 3 ===================== -->
+        <article class="career-card reveal" id="career-devsecops">
+            <header class="cc-head">
+                <svg class="cc-icon"><use href="#i-pipeline"/></svg>
+                <div>
+                    <span class="cc-num">Career 3</span>
+                    <h3>DevSecOps Engineer</h3>
+                    <p>Advertised as DevSecOps Engineer or Senior / Lead DevSecOps Engineer (E3, E8 to E10).</p>
+                </div>
+                <ul class="cc-badges">
+                    <li>Usually 2 to 8 years (E8, E10)</li>
+                </ul>
+            </header>
+
+            <div class="cc-grid">
+                <div class="cc-item span-2">
+                    <h4><svg><use href="#i-briefcase"/></svg>Job description and main responsibilities</h4>
+                    <p>A DevSecOps Engineer automates security inside the software delivery pipeline and the cloud infrastructure that runs it, so every release is checked before it goes live.</p>
+                    <ul>
+                        <li>Automate security checks in the build pipeline, such as secret detection and dependency scanning (Wiz, 2026).</li>
+                        <li>Secure infrastructure-as-code and harden container images (Wiz, 2026).</li>
+                        <li>Embed SAST and DAST across the development lifecycle (E9).</li>
+                        <li>Vulnerability scanning, SIEM and compliance automation (E10).</li>
+                    </ul>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-cap"/></svg>Educational qualifications</h4>
+                    <ul>
+                        <li>Degree in Computer Science or IT (E3).</li>
+                        <li>Certified Kubernetes Security Specialist, which requires the CKA first (CNCF, n.d.); AWS or Azure cloud certifications.</li>
+                        <li>CISSP, CISA or CRISC for senior and governance-focused roles (E10).</li>
+                    </ul>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-chip"/></svg>Essential technical skills</h4>
+                    <ul>
+                        <li>CI/CD pipelines and infrastructure-as-code (E9).</li>
+                        <li>Containers and orchestration with Docker and Kubernetes (E9).</li>
+                        <li>Cloud platforms AWS, Azure or GCP (E3, E9, E10); API security with OAuth 2.0, OpenID Connect and JWT (E8).</li>
+                    </ul>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-terminal"/></svg>Programming languages and security tools</h4>
+                    <p><b>Languages:</b> Python, Go or Bash (Wiz, 2026; E10); Python, Java, JavaScript or Go (E8).</p>
+                    <p><b>Tools:</b> Terraform or Ansible; GitHub Actions or GitLab CI; Docker and Kubernetes; SAST and DAST scanners (E9); SIEM (E10).</p>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-trend"/></svg>Career opportunities and future demand</h4>
+                    <p>Telecommunications, consulting, software and banking companies in Kuala Lumpur advertise this role (E3, E8 to E10). Demand is supported by new attention to the software supply chain: OWASP Top 10:2025 added A03 Software Supply Chain Failures (OWASP Foundation, 2025), and NIST released a draft Secure Software Development Framework version 1.2 in December 2025 (NIST, 2025). Senior engineers can progress to Director of Security or CISO (Wiz, 2026).</p>
+                </div>
+
+                <div class="cc-item span-2 net">
+                    <h4><svg><use href="#i-network"/></svg>Contribution to network and information security</h4>
+                    <p>A DevSecOps Engineer protects the systems that build and host applications. Secret detection stops passwords and API keys from leaking into code, dependency scanning blocks vulnerable libraries, and hardened containers and cloud configurations reduce the services exposed on the network. Continuous vulnerability scanning and SIEM integration help security teams detect and respond to threats (E10).</p>
+                </div>
+
+                <div class="cc-item">
+                    <h4><svg><use href="#i-people"/></svg>Personal and professional skills</h4>
+                    <p>Balancing delivery speed with security, explaining risk in business terms, continuous learning, documentation (E10).</p>
+                </div>
+                <div class="cc-item">
+                    <h4><svg><use href="#i-building"/></svg>Possible industries</h4>
+                    <p>Telecommunications, consulting, software and SaaS companies, banking.</p>
+                </div>
+                <div class="cc-item span-2">
+                    <h4><svg><use href="#i-steps"/></svg>Career progression</h4>
+                    <p class="path">Security tooling and triage &rarr; DevSecOps Engineer &rarr; Senior / Lead Engineer &rarr; Director of Security &rarr; CISO (Wiz, 2026). Most ads ask for 2 to 8 years of experience.</p>
+                </div>
+            </div>
+        </article>
+
+
+        <!-- ===================== COMPARISON TABLE ===================== -->
+        <h3 class="sub-title reveal">Comparison of the Three Careers</h3>
+        <div class="table-wrap reveal">
+            <table class="data-table compare-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Aspect</th>
+                        <th scope="col">Secure Software Developer</th>
+                        <th scope="col">AppSec Engineer</th>
+                        <th scope="col">DevSecOps Engineer</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">Main focus</th><td>Writing secure code</td><td>Testing and reviewing others' code</td><td>Securing the pipeline and infrastructure</td></tr>
+                    <tr><th scope="row">Stage of the lifecycle</th><td>Design and coding</td><td>Design review, testing and code audit</td><td>Build, release and operations</td></tr>
+                    <tr><th scope="row">Education</th><td>Degree in CS, SE or IT (E1 to E3)</td><td>Degree in CS or Information Security (E6, E7)</td><td>Degree in CS or IT (E3)</td></tr>
+                    <tr><th scope="row">Open to fresh graduates</th><td>Yes (E1, E3)</td><td>Rarely, 3 to 7 years</td><td>Rarely, 2 to 8 years</td></tr>
+                    <tr><th scope="row">Programming languages</th><td>Python, C/C++, JavaScript, C#</td><td>Java, Node.js, Go, Python</td><td>Python, Go, Bash</td></tr>
+                    <tr><th scope="row">Typical security tools</th><td>Git, CI/CD, SAST</td><td>Burp Suite, OWASP ZAP, SonarQube, Snyk</td><td>Terraform, GitHub Actions, Docker, Kubernetes</td></tr>
+                    <tr><th scope="row">Key certification</th><td>Security+ now, CSSLP later</td><td>GWEB, BSCP, OSWE</td><td>CKS, cloud certifications</td></tr>
+                    <tr><th scope="row">Demand indicator</th><td>US software developers +10%, 2025 to 2035 (BLS, 2026a)</td><td>US information security analysts +21%, 2025 to 2035 (BLS, 2026b)</td><td>Driven by supply chain security (OWASP Foundation, 2025)</td></tr>
+                    <tr><th scope="row">Network security contribution</th><td>Removes remotely exploitable flaws at the source</td><td>Finds flaws before attackers reach them</td><td>Protects build systems, secrets and cloud services</td></tr>
+                    <tr><th scope="row">Closest to my experience</th><td>PHP, MySQL, Flutter projects</td><td>Needs security testing skills</td><td>Needs cloud and DevOps skills</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <!-- ===================== ANALYSIS ===================== -->
+        <div class="glass-card analysis reveal">
+            <h3>Analysis: How the Careers Differ and How They Relate to My Background</h3>
+            <p>The three careers share the same goal, secure software, but work at different stages of the software lifecycle. A Secure Software Developer prevents vulnerabilities while writing the code, an AppSec Engineer finds the vulnerabilities that remain through testing and review, and a DevSecOps Engineer protects the pipeline and infrastructure that build and run the code. All three depend on the OWASP Top 10, but they apply it in different ways: in code, in tests and in automated checks.</p>
+            <p>The careers also differ in how they are entered. Malaysian employers open software development roles to fresh graduates (E1, E3), while AppSec and DevSecOps roles usually ask for two to eight years of experience, often with a development background first (E4, E7). This makes Secure Software Developer a realistic first step, with AppSec Engineer as a natural later progression.</p>
+            <p>My Software Development background fits the first career most closely. I have built a web system with PHP and MySQL (KariGo) and a mobile app with Flutter and Firebase (Campus Side Hustle Hub), including user authentication, admin roles and a report system. To move towards AppSec, I would need security testing skills such as OWASP ZAP and Burp Suite; to move towards DevSecOps, I would need cloud, container and CI/CD skills. These gaps are addressed in <a href="#skills">Section E</a> and <a href="#plan">Section F</a>.</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     C. SELECTED CAREER AND ITS RELEVANCE TO NETWORK SECURITY
+     ========================================================== -->
+<section id="selected" class="section dark">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="section-label">Section C</span>
+            <h2>My Selected Career: <span class="accent">Secure Software Developer</span></h2>
+        </div>
+
+        <div class="card-grid three">
+            <article class="glass-card reveal">
+                <span class="card-icon">01</span>
+                <h3>Why I selected it</h3>
+                <p>I enjoy building complete systems, and while building KariGo and Campus Side Hustle Hub I saw how much depends on security: user accounts, chats between strangers, payment details and admin controls. A feature that works but can be abused is not finished. This career lets me keep building while making sure what I build can be trusted. It is also a realistic entry point: development roles accept fresh graduates (E1, E3), while AppSec and DevSecOps roles usually expect development experience first (E4, E7).</p>
+            </article>
+            <article class="glass-card reveal" style="--d:.1s">
+                <span class="card-icon">02</span>
+                <h3>How it relates to my interests</h3>
+                <p>My main interest is building software from scratch, on the web (PHP, MySQL) and on mobile (Flutter, Firebase). My interest in quantum computing also connects here, because quantum computers will break today's encryption and developers will have to move to post-quantum cryptography (see <a href="#future">Future section</a>).</p>
+            </article>
+            <article class="glass-card reveal" style="--d:.2s">
+                <span class="card-icon">03</span>
+                <h3>How it relates to my academic background</h3>
+                <p>My Software Development programme at UniSZA gave me programming, database, web application development and software testing foundations, and CSA30203 Special Topics in Computer Network Security showed me how attacks reach applications over the network. KariGo (team project) and Campus Side Hustle Hub (mobile app) are where I applied these skills.</p>
+            </article>
+        </div>
+
+        <h3 class="sub-title reveal">Where network security is relevant to the role</h3>
+        <div class="relevance-grid">
+            <article class="rel-card reveal">
+                <h4>Secure communication (TLS)</h4>
+                <p class="rel-why"><b>Why it matters:</b> App data crosses untrusted networks; weak or misconfigured crypto is A04:2025 Cryptographic Failures (OWASP Foundation, 2025).</p>
+                <p class="rel-do"><b>What I would do:</b> Use HTTPS with TLS 1.2 or later for every API call, validate certificates, never turn off verification in code.</p>
+            </article>
+            <article class="rel-card reveal">
+                <h4>Authentication</h4>
+                <p class="rel-why"><b>Why it matters:</b> A07:2025 Authentication Failures; employers ask for OAuth 2.0, OpenID Connect and JWT (E7, E8).</p>
+                <p class="rel-do"><b>What I would do:</b> Build MFA-ready login, store and expire tokens safely, rate-limit login attempts.</p>
+            </article>
+            <article class="rel-card reveal">
+                <h4>API security</h4>
+                <p class="rel-why"><b>Why it matters:</b> APIs are the network-facing side of modern apps; broken object-level authorisation and injection are top API threats (E8).</p>
+                <p class="rel-do"><b>What I would do:</b> Check permission on the server for every request, validate input, apply rate limits.</p>
+            </article>
+            <article class="rel-card reveal">
+                <h4>Access control</h4>
+                <p class="rel-why"><b>Why it matters:</b> A01:2025 Broken Access Control is still number one (OWASP Foundation, 2025).</p>
+                <p class="rel-do"><b>What I would do:</b> Deny by default; make sure only admins reach admin functions, as in my Manage Listings screen.</p>
+            </article>
+            <article class="rel-card reveal">
+                <h4>Application vulnerabilities</h4>
+                <p class="rel-why"><b>Why it matters:</b> Injection (A05:2025) is exploited remotely over the network (OWASP Foundation, 2025).</p>
+                <p class="rel-do"><b>What I would do:</b> Use prepared statements in PHP and MySQL, encode output, threat-model new features with STRIDE (E4, E8).</p>
+            </article>
+            <article class="rel-card reveal">
+                <h4>Misconfiguration</h4>
+                <p class="rel-why"><b>Why it matters:</b> Rose to A02:2025 (OWASP Foundation, 2025); open debug routes and loose database rules expose apps.</p>
+                <p class="rel-do"><b>What I would do:</b> Harden settings, remove debug routes, lock down Firebase security rules.</p>
+            </article>
+            <article class="rel-card reveal">
+                <h4>Data protection</h4>
+                <p class="rel-why"><b>Why it matters:</b> Malaysia's amended PDPA requires breach notification and extends the Security Principle to data processors (Rajah &amp; Tann Asia, 2025).</p>
+                <p class="rel-do"><b>What I would do:</b> Encrypt personal data in transit and at rest, hide details like bank numbers from other users, log access.</p>
+            </article>
+            <article class="rel-card reveal">
+                <h4>Zero Trust</h4>
+                <p class="rel-why"><b>Why it matters:</b> No user or device is trusted just because of its network location (Rose et al., 2020).</p>
+                <p class="rel-do"><b>What I would do:</b> Check identity and permission on every service call, even inside the company network.</p>
+            </article>
+        </div>
+
+        <div class="glass-card wide reveal">
+            <h3>Security responsibilities involved</h3>
+            <ul class="check-list cols-2">
+                <li>Following a Secure SDLC (E3) and NIST's Secure Software Development Framework (Souppaya et al., 2022).</li>
+                <li>Fixing findings from SAST, DAST and dependency scanning tools (E4, E7).</li>
+                <li>Taking part in threat modelling and code review (E4, E8).</li>
+                <li>Keeping third-party libraries safe and up to date (A03:2025 Software Supply Chain Failures).</li>
+                <li>Protecting personal data under the PDPA and, in critical sectors, the Cyber Security Act 2024.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     D. FUTURE PROSPECTS AND EMERGING DEVELOPMENTS
+     ========================================================== -->
+<section id="future" class="section dark">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="section-label">Section D</span>
+            <h2>Future Prospects and Emerging Developments</h2>
+            <p class="lead">Three developments will change how a Secure Software Developer works over the next few years.</p>
+        </div>
+
+        <div class="future-list">
+            <article class="future-card reveal">
+                <div class="future-num">01</div>
+                <div class="future-body">
+                    <h3>AI writes more of the code</h3>
+                    <dl>
+                        <dt>What is happening</dt>
+                        <dd>In Veracode's October 2026 test of 18 AI models, the average security pass rate rose to 62%, but about 38% of AI-generated code samples still had a vulnerability. Java passed only 31% of the time, and log injection only 13% (Veracode, 2026).</dd>
+                        <dt>How it changes the career</dt>
+                        <dd>Less time typing routine code and more time reviewing code an AI wrote. The secure developer becomes the person who catches the flaws AI still misses. New attacks such as prompt injection against AI features are already part of security training (PortSwigger, n.d.).</dd>
+                        <dt>New knowledge and skills</dt>
+                        <dd>Reviewing AI output for security, running SAST tools in the IDE and pipeline, and understanding risks specific to AI features.</dd>
+                    </dl>
+                </div>
+            </article>
+
+            <article class="future-card reveal">
+                <div class="future-num">02</div>
+                <div class="future-body">
+                    <h3>Post-quantum cryptography</h3>
+                    <dl>
+                        <dt>What is happening</dt>
+                        <dd>NIST approved its first three post-quantum standards on 13 August 2024: FIPS 203 (ML-KEM) for key exchange, and FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA) for digital signatures, and urged organisations to start using them now (NIST, 2024).</dd>
+                        <dt>How it changes the career</dt>
+                        <dd>Apps that hard-code RSA or elliptic-curve cryptography will need updating. Developers will have to find where cryptography is used and design code so algorithms can be swapped later. This links to my interest in quantum computing.</dd>
+                        <dt>New knowledge and skills</dt>
+                        <dd>Understanding ML-KEM and ML-DSA, using trusted crypto libraries instead of writing my own, and designing for "crypto-agility".</dd>
+                    </dl>
+                </div>
+            </article>
+
+            <article class="future-card reveal">
+                <div class="future-num">03</div>
+                <div class="future-body">
+                    <h3>Software supply chain security</h3>
+                    <dl>
+                        <dt>What is happening</dt>
+                        <dd>OWASP Top 10:2025 added A03 Software Supply Chain Failures, which covers libraries, build systems and distribution (OWASP Foundation, 2025). NIST released a draft of its Secure Software Development Framework version 1.2 in December 2025 (NIST, 2025).</dd>
+                        <dt>How it changes the career</dt>
+                        <dd>Developers are responsible not only for their own code but for every library, package and build step they use. My Flutter and PHP projects already depend on many third-party packages.</dd>
+                        <dt>New knowledge and skills</dt>
+                        <dd>Dependency scanning tools such as Snyk or OWASP Dependency-Check (E7), software bills of materials (SBOMs), pinning package versions and scanning code for leaked secrets.</dd>
+                    </dl>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     E. TRANSFERABLE SKILLS AND COMPETENCY GAPS
+     (On phones, script.js turns each table row into a small card.)
+     ========================================================== -->
+<section id="skills" class="section dark">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="section-label">Section E</span>
+            <h2>My Transferable Skills and Competency Gaps</h2>
+            <p class="lead">I compared what Malaysian employers ask for (Evidence E1 to E10) with what I can do today.</p>
+        </div>
+
+        <div class="table-wrap reveal">
+            <table class="data-table stack-mobile">
+                <thead>
+                    <tr><th>Career requirement</th><th>My current capability</th><th>Evidence</th><th>Gap</th><th>Improvement needed</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Programming (E1, E3, E4)</td><td>Good in PHP and Dart (Flutter)</td><td>KariGo, Campus Side Hustle Hub</td><td>Little Java or Python, which most ads list</td><td>Build one small project in Java or Python</td></tr>
+                    <tr><td>Secure coding and OWASP Top 10 (E2, E4, E7)</td><td>Basic: login, admin roles and a report system in my apps</td><td>Campus Side Hustle Hub admin and report screens</td><td>Never tested my apps against OWASP Top 10</td><td>PortSwigger Web Security Academy labs; review KariGo for SQL injection and XSS</td></tr>
+                    <tr><td>Databases (E3)</td><td>Good in MySQL; basic Firebase (NoSQL)</td><td>KariGo, Campus Side Hustle Hub</td><td>Database security rules and encryption</td><td>Write and test Firebase security rules; use prepared statements everywhere</td></tr>
+                    <tr><td>Basic networking and Linux (E2)</td><td>Basic, from CSA30203</td><td>CSA30203 coursework</td><td>Little hands-on Linux</td><td>Practise Linux commands and set up a small web server</td></tr>
+                    <tr><td>Git and CI/CD (E3, E4)</td><td>Basic Git</td><td>Team project work</td><td>No CI/CD pipeline yet</td><td>Put projects on GitHub and add GitHub Actions with a security scan</td></tr>
+                    <tr><td>API and authentication security (E7, E8)</td><td>Basic: login and sign-up with Firebase Authentication</td><td>Campus Side Hustle Hub login screen</td><td>No OAuth or JWT experience</td><td>Build a small API secured with JWT</td></tr>
+                    <tr><td>Cloud basics (E3)</td><td>Basic: Firebase</td><td>Campus Side Hustle Hub</td><td>No AWS or Azure</td><td>AWS Cloud Practitioner free training</td></tr>
+                    <tr><td>Security testing tools (E7)</td><td>None yet</td><td>-</td><td>Never used SAST or DAST tools</td><td>Scan KariGo with OWASP ZAP and SonarQube</td></tr>
+                    <tr><td>Problem solving (E1)</td><td>Good</td><td>Fixed bugs and features while building two full apps</td><td>Debugging under time pressure</td><td>Join a CTF or hackathon</td></tr>
+                    <tr><td>Teamwork and communication (E1 to E3)</td><td>Good</td><td>KariGo team project</td><td>Explaining security issues to non-technical people</td><td>Present my security review of KariGo to my team</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     F. PERSONAL CAREER DEVELOPMENT PLAN (vertical timeline)
+     ========================================================== -->
+<section id="plan" class="section dark">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="section-label">Section F</span>
+            <h2>My Personal Career Development Plan</h2>
+            <p class="lead">Each goal below closes a gap from the Skills section.</p>
+        </div>
+
+        <ol class="roadmap">
+            <li class="road-item reveal">
+                <span class="road-time">January to February 2027</span>
+                <div class="road-card">
+                    <h3>Understand common web attacks (OWASP Top 10 gap)</h3>
+                    <p><b>Action:</b> Complete the free PortSwigger Web Security Academy labs on SQL injection, XSS, access control and authentication</p>
+                    <p><b>Expected evidence:</b> Lab completion screenshots and notes on GitHub</p>
+                </div>
+            </li>
+            <li class="road-item reveal">
+                <span class="road-time">February to March 2027</span>
+                <div class="road-card">
+                    <h3>Secure my own projects (security testing gap)</h3>
+                    <p><b>Action:</b> Scan KariGo with OWASP ZAP and SonarQube, then fix what they find</p>
+                    <p><b>Expected evidence:</b> Before-and-after scan reports and a short write-up</p>
+                </div>
+            </li>
+            <li class="road-item reveal">
+                <span class="road-time">March 2027</span>
+                <div class="road-card">
+                    <h3>Show my code publicly (Git and CI/CD gap)</h3>
+                    <p><b>Action:</b> Put KariGo and Campus Side Hustle Hub on GitHub and add GitHub Actions with a dependency scan</p>
+                    <p><b>Expected evidence:</b> GitHub repositories with passing security checks</p>
+                </div>
+            </li>
+            <li class="road-item reveal">
+                <span class="road-time">April to June 2027</span>
+                <div class="road-card">
+                    <h3>Learn another language employers ask for (programming gap)</h3>
+                    <p><b>Action:</b> Build a small REST API in Java or Python, secured with JWT</p>
+                    <p><b>Expected evidence:</b> GitHub repository and a demo</p>
+                </div>
+            </li>
+            <li class="road-item reveal">
+                <span class="road-time">By end of 2027</span>
+                <div class="road-card">
+                    <h3>Get an entry-level security certification</h3>
+                    <p><b>Action:</b> Study for and sit CompTIA Security+ (SY0-701) or ISC2 Certified in Cybersecurity (CC)</p>
+                    <p><b>Expected evidence:</b> Certificate</p>
+                </div>
+            </li>
+            <li class="road-item reveal">
+                <span class="road-time">Final year, 2027 to 2028</span>
+                <div class="road-card">
+                    <h3>Gain real industry experience</h3>
+                    <p><b>Action:</b> Apply for industrial training in a software or security team, and build my Final Year Project with security in mind</p>
+                    <p><b>Expected evidence:</b> Internship placement letter and FYP security features</p>
+                </div>
+            </li>
+            <li class="road-item reveal">
+                <span class="road-time">3 to 5 years after graduating</span>
+                <div class="road-card">
+                    <h3>Grow into a specialist (long term)</h3>
+                    <p><b>Action:</b> Work as a developer, become my team's security champion, then aim for ISC2 CSSLP</p>
+                    <p><b>Expected evidence:</b> CSSLP certification</p>
+                </div>
+            </li>
+        </ol>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     G. PERSONAL REFLECTION
+     DRAFT: read every answer and change anything that is not
+     true for you. It must be in your own words.
+     ========================================================== -->
+<section id="reflection" class="section dark">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="section-label">Section G</span>
+            <h2>Personal Reflection</h2>
+        </div>
+
+        <div class="reflect-grid">
+            <article class="reflect-card reveal">
+                <span class="q-num">Q1</span>
+                <h3>What did I learn about my selected career?</h3>
+                <p>I learned that "Secure Software Developer" is rarely used as a job title in Malaysia. Employers usually advertise it as a software engineer or security engineer role that expects security skills. I also learned that this career is the most realistic starting point for me, because AppSec and DevSecOps roles usually ask for development experience first.</p>
+            </article>
+            <article class="reflect-card reveal">
+                <span class="q-num">Q2</span>
+                <h3>How has my understanding of network security changed?</h3>
+                <p>Before this course, I thought network security was mainly about firewalls and network administrators. Now I see that most attacks reach applications through the network, through login pages, APIs and database queries. That means the code I write is part of the network's defence, not something separate from it.</p>
+            </article>
+            <article class="reflect-card reveal">
+                <span class="q-num">Q3</span>
+                <h3>Which of my existing skills could help me enter this career?</h3>
+                <p>Building KariGo and Campus Side Hustle Hub gave me real experience with full systems: user accounts, databases, admin roles and a report system. I already understand how data flows from the user to the server, which helps me see where security needs to be added. Working in a team on KariGo also improved my communication.</p>
+            </article>
+            <article class="reflect-card reveal">
+                <span class="q-num">Q4</span>
+                <h3>What is my most important competency gap?</h3>
+                <p>My biggest gap is security testing. I have built working apps, but I have never tested them against the OWASP Top 10 or scanned them with tools like OWASP ZAP. I cannot yet prove that my own systems are secure.</p>
+            </article>
+            <article class="reflect-card highlight reveal">
+                <span class="q-num">Q5</span>
+                <h3>What first action am I committed to taking, and by when?</h3>
+                <p>By the end of February 2027, I will complete the PortSwigger Web Security Academy labs on SQL injection and access control, then use what I learn to review KariGo for the same flaws.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     PORTFOLIO (light section with tabs)
+     Projects | Certificates | Awards
+     ========================================================== -->
+<div class="big-word" aria-hidden="true"><span>PORTFOLIO</span></div>
+
+<section id="portfolio" class="section light">
+    <div class="container">
+        <div class="section-head center reveal">
+            <span class="section-label">Project Experience &middot; supports Sections A and H</span>
+            <h2>Portfolio</h2>
+            <p class="lead">Work I have built, and space for the certificates and awards I earn next.</p>
+        </div>
+
+        <div class="tabs" data-tabs>
+            <div class="tab-list pill-tabs reveal" role="tablist" aria-label="Portfolio">
+                <button class="tab" role="tab" aria-selected="true" aria-controls="tab-projects" id="t-projects">
+                    <span class="tab-ico">&lt;/&gt;</span> Projects
+                </button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="tab-certs" id="t-certs" tabindex="-1">
+                    <span class="tab-ico">&#127891;</span> Certificates
+                </button>
+                <button class="tab" role="tab" aria-selected="false" aria-controls="tab-awards" id="t-awards" tabindex="-1">
+                    <span class="tab-ico">&#127942;</span> Awards
+                </button>
+            </div>
+
+            <!-- ---------- PROJECTS ---------- -->
+            <div class="tab-panel" role="tabpanel" id="tab-projects" aria-labelledby="t-projects">
+                <div class="project-grid">
+
+                    <!-- KariGo -->
+                    <article class="project-card reveal">
+                        <div class="project-media">
+                            <!-- ADD A SCREENSHOT: save a screenshot of the KariGo home page as karigo.jpg
+                                 next to index.html. Until then, a placeholder box shows instead. -->
+                            <img src="karigo.png" alt="KariGo home page" class="needs-fallback" data-fallback="Add a KariGo screenshot (karigo.png) next to index.html">
+                        </div>
+                        <div class="project-body">
+                            <span class="project-type">Team project &middot; Web</span>
+                            <h3>KariGo</h3>
+                            <p>A Malaysian freelance marketplace where freelancers find jobs and clients hire them, built with my team using PHP and MySQL.</p>
+                            <ul class="stack">
+                                <li>PHP</li><li>MySQL</li><li>HTML</li><li>CSS</li>
+                            </ul>
+                            <a href="https://nasrularman.unisza.work/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View live site &nearr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Campus Side Hustle Hub -->
+                    <article class="project-card reveal" style="--d:.1s">
+                        <div class="project-media gallery" data-gallery>
+                            <button class="shot" type="button"><img src="images/csh-login.jpg" alt="Campus Side Hustle Hub: login screen"></button>
+                            <button class="shot" type="button"><img src="images/csh-filter.jpg" alt="Campus Side Hustle Hub: filter and sort services"></button>
+                            <button class="shot" type="button"><img src="images/csh-admin.jpg" alt="Campus Side Hustle Hub: admin manage listings"></button>
+                            <button class="shot" type="button"><img src="images/csh-report.jpg" alt="Campus Side Hustle Hub: report a listing"></button>
+                        </div>
+                        <div class="project-body">
+                            <span class="project-type">Mobile app</span>
+                            <h3>Campus Side Hustle Hub</h3>
+                            <p>A mobile marketplace built with Flutter and Firebase where students offer side services such as tutoring, food, laundry and programming. Features include in-app chat, QR code listings, seller ratings, map navigation and a report system.</p>
+                            <p class="security-note"><b>&#128737; Security features:</b> Firebase Authentication with email verification, generic login error messages, and an admin dashboard that can review reports, suspend accounts and remove listings.</p>
+                            <ul class="stack">
+                                <li>Flutter (Dart)</li><li>Firebase</li><li>Firebase Authentication</li>
+                            </ul>
+                            <p class="hint">Tap a screenshot to enlarge it.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- ---------- CERTIFICATES ---------- -->
+            <div class="tab-panel" role="tabpanel" id="tab-certs" aria-labelledby="t-certs" hidden>
+                <div class="cert-grid">
+                    <!-- FILL IN: copy this whole <article> once for each Coursera certificate.
+                         Change the course name, the date, the image (save a picture of the certificate, e.g. cert-1.jpg)
+                         and the verify link. Then delete the "empty-state" paragraph below. -->
+                    <article class="cert-card placeholder-card">
+                        <div class="cert-media">
+                            <img src="cert-1.jpg" alt="Coursera certificate" class="needs-fallback" data-fallback="Certificate image (cert-1.jpg)">
+                        </div>
+                        <div class="cert-body">
+                            <span class="project-type">Coursera</span>
+                            <h3>[Course name]</h3>
+                            <p>Completed: [month year]</p>
+                            <a href="#" class="text-link">Verify certificate &nearr;</a>
+                        </div>
+                    </article>
+                </div>
+                <p class="empty-state">My Coursera certificates will be listed here.</p>
+            </div>
+
+            <!-- ---------- AWARDS ---------- -->
+            <div class="tab-panel" role="tabpanel" id="tab-awards" aria-labelledby="t-awards" hidden>
+                <div class="empty-card">
+                    <span class="empty-ico">&#127942;</span>
+                    <h3>No awards yet</h3>
+                    <p>This space is ready for future results, such as a CTF or hackathon, which is part of my development plan (<a href="#skills">Section E</a> and <a href="#plan">Section F</a>).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     H. SUPPORTING EVIDENCE AND REFERENCES
+     ========================================================== -->
+<section id="evidence" class="section light alt">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="section-label">Section H</span>
+            <h2>Supporting Evidence and References</h2>
+        </div>
+
+        <div class="card-grid two">
+            <article class="light-card reveal">
+                <h3>My own work</h3>
+                <ul class="check-list dark-text">
+                    <li><strong>KariGo:</strong> freelance marketplace built with my team using PHP and MySQL (see <a href="#portfolio">Portfolio</a>).</li>
+                    <li><strong>Campus Side Hustle Hub:</strong> Flutter and Firebase mobile app, with screenshots in the <a href="#portfolio">Portfolio</a>.</li>
+                    <!-- FILL IN: replace this line with the names and links of your Coursera certificates -->
+                    <li class="fill-me"><strong>Coursera certificates:</strong> add the names and links of your certificates here.</li>
+                </ul>
+            </article>
+            <article class="light-card reveal" style="--d:.1s">
+                <h3>How I gathered evidence</h3>
+                <p>I read 10 Malaysian job advertisements on 15 December 2026 (E1 to E10) and used official sources such as OWASP, NIST, the certification bodies and the U.S. Bureau of Labor Statistics. Most sources were accessed on 15 December 2026; the two Bureau of Labor Statistics pages on 19 December 2026.</p>
+            </article>
+        </div>
+
+        <h3 class="sub-title reveal">Job advertisements (read 15 December 2026)</h3>
+        <div class="table-wrap light-table reveal">
+            <table class="data-table stack-mobile">
+                <thead>
+                    <tr><th>#</th><th>Role</th><th>Employer / recruiter</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>E1</td><td><a href="https://apply.workable.com/insidersecurity/jobs/view/92A106F64F" target="_blank" rel="noopener">Software Engineer (cybersecurity products)</a></td><td>InsiderSecurity</td><td>Posted 22 May 2025</td></tr>
+                    <tr><td>E2</td><td><a href="https://my.hiredly.com/jobs/jobs-malaysia-telekom-malaysia-job-junior-senior-security-engineer" target="_blank" rel="noopener">Junior/Senior Security Engineer</a></td><td>Telekom Malaysia (Hiredly)</td><td>Date not shown</td></tr>
+                    <tr><td>E3</td><td><a href="https://jobs.sea.deloitte.com/job/Kuala-Lumpur-DRSC-Global-Technology-DevSecOps-Engineer/1215109766" target="_blank" rel="noopener">DRSC Global Technology DevSecOps Engineer</a></td><td>Deloitte Malaysia</td><td>Posted 9 Nov 2025</td></tr>
+                    <tr><td>E4</td><td><a href="https://www.robertwalters.com.my/techtransformation/jobs/cybersecurityinformationsecurity/1897985-lead-application-security-engineer.html" target="_blank" rel="noopener">Lead Application Security Engineer</a></td><td>Robert Walters (digital bank)</td><td>Posted 17 Jun 2026</td></tr>
+                    <tr><td>E5</td><td><a href="https://www.randstad.com.my/jobs/senior-application-security-engineer-appsec_kuala-lumpur_47519023/" target="_blank" rel="noopener">Senior Application Security Engineer</a></td><td>Randstad (fintech)</td><td>Date not shown</td></tr>
+                    <tr><td>E6</td><td><a href="https://www.tngdigital.com.my/careers/job/795/" target="_blank" rel="noopener">Specialist, Application Security</a></td><td>TNG Digital</td><td>Date not shown</td></tr>
+                    <tr><td>E7</td><td><a href="https://www.foundit.my/job/application-security-engineer-devsecops-ci-cd-sast-dast-sca-emapta-global-malaysia-51539389" target="_blank" rel="noopener">Application Security Engineer (DevSecOps)</a></td><td>emapta global (foundit.my)</td><td>Closed; updated 18 May 2026</td></tr>
+                    <tr><td>E8</td><td><a href="https://jobs.workable.com/jobs/fc3d0356-33cd-407d-9ef4-94863ed604a1" target="_blank" rel="noopener">DevSecOps Engineer (API security)</a></td><td>Two95 International</td><td>Date not shown</td></tr>
+                    <tr><td>E9</td><td><a href="https://www.randstad.com.my/jobs/devsecops_kuala-lumpur_46670742" target="_blank" rel="noopener">Senior/Lead DevSecOps Engineer</a></td><td>Randstad (telco)</td><td>Date not shown</td></tr>
+                    <tr><td>E10</td><td><a href="https://my.hiredly.com/jobs/jobs-malaysia-nextlabs-malaysia-sdn-bhd-job-devsecops-engineer-6" target="_blank" rel="noopener">DevSecOps Engineer</a></td><td>NextLabs (Malaysia) (Hiredly)</td><td>Date not shown</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="sub-title reveal">References (APA 7th edition)</h3>
+        <p class="muted reveal">All sources accessed on 15 December 2026 unless another date is given.</p>
+        <ul class="references reveal">
+            <li>CMS. (2024, August). <em>Malaysia's new cyber security law takes effect</em>. CMS Law-Now. <a href="https://cms.law/en/int/blogs/law-now-blog/malaysia-s-new-cyber-security-law-takes-effect" target="_blank" rel="noopener">https://cms.law/en/int/blogs/law-now-blog/malaysia-s-new-cyber-security-law-takes-effect</a></li>
+            <li>CNCF. (n.d.). <em>Certified Kubernetes Security Specialist (CKS)</em>. Cloud Native Computing Foundation. Retrieved December 15, 2026, from <a href="https://www.cncf.io/training/certification/cks" target="_blank" rel="noopener">https://www.cncf.io/training/certification/cks</a></li>
+            <li>CompTIA. (n.d.). <em>CompTIA Security+ (V7)</em>. Retrieved December 15, 2026, from <a href="https://www.comptia.org/en-us/certifications/security/v7/" target="_blank" rel="noopener">https://www.comptia.org/en-us/certifications/security/v7/</a></li>
+            <li>CyberSecurityGuide. (2026, December 10). <em>How to become a security software developer: Salary, skills and certifications</em>. <a href="https://cybersecurityguide.org/careers/security-software-developer/" target="_blank" rel="noopener">https://cybersecurityguide.org/careers/security-software-developer/</a></li>
+            <li>Deloitte Malaysia. (2025, November 9). <em>DRSC Global Technology DevSecOps Engineer</em> [Job advertisement]. <a href="https://jobs.sea.deloitte.com/job/Kuala-Lumpur-DRSC-Global-Technology-DevSecOps-Engineer/1215109766" target="_blank" rel="noopener">https://jobs.sea.deloitte.com/job/Kuala-Lumpur-DRSC-Global-Technology-DevSecOps-Engineer/1215109766</a></li>
+            <li>EC-Council. (n.d.). <em>Certified Application Security Engineer (CASE)</em>. Retrieved December 15, 2026, from <a href="https://cert.eccouncil.org/ec-certified-application-security-engineer.html" target="_blank" rel="noopener">https://cert.eccouncil.org/ec-certified-application-security-engineer.html</a></li>
+            <li>emapta global. (2026). <em>Application Security Engineer (DevSecOps, CI/CD, SAST/DAST/SCA)</em> [Job advertisement, closed]. foundit.my. <a href="https://www.foundit.my/job/application-security-engineer-devsecops-ci-cd-sast-dast-sca-emapta-global-malaysia-51539389" target="_blank" rel="noopener">https://www.foundit.my/job/application-security-engineer-devsecops-ci-cd-sast-dast-sca-emapta-global-malaysia-51539389</a></li>
+            <li>GIAC. (n.d.). <em>GIAC Certified Web Application Defender (GWEB)</em>. Retrieved December 15, 2026, from <a href="https://www.giac.org/certifications/certified-web-application-defender-gweb/" target="_blank" rel="noopener">https://www.giac.org/certifications/certified-web-application-defender-gweb/</a></li>
+            <li>InsiderSecurity. (2025, May 22). <em>Software Engineer (Malaysia)</em> [Job advertisement]. Workable. <a href="https://apply.workable.com/insidersecurity/jobs/view/92A106F64F" target="_blank" rel="noopener">https://apply.workable.com/insidersecurity/jobs/view/92A106F64F</a></li>
+            <li>ISC2. (n.d.-a). <em>CSSLP experience requirements</em>. Retrieved December 15, 2026, from <a href="https://www.isc2.org/certifications/csslp/experience-requirements" target="_blank" rel="noopener">https://www.isc2.org/certifications/csslp/experience-requirements</a></li>
+            <li>ISC2. (n.d.-b). <em>Why is the One Million Certified in Cybersecurity program ending?</em> Retrieved December 15, 2026, from <a href="https://www.isc2.org/1MCC" target="_blank" rel="noopener">https://www.isc2.org/1MCC</a></li>
+            <li>JobStreet Malaysia. (2026). <em>Application security engineer jobs</em> [Job search results]. Retrieved December 15, 2026, from <a href="https://my.jobstreet.com/application-security-engineer-jobs" target="_blank" rel="noopener">https://my.jobstreet.com/application-security-engineer-jobs</a></li>
+            <li>National Cyber Security Agency (NACSA). (n.d.). <em>Cyber Security Act 2024 (Act 854)</em>. Retrieved December 15, 2026, from <a href="https://www.nacsa.gov.my/act854.php" target="_blank" rel="noopener">https://www.nacsa.gov.my/act854.php</a></li>
+            <li>National Institute of Standards and Technology. (2024, August 13). <em>NIST releases first 3 finalized post-quantum encryption standards</em>. <a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards" target="_blank" rel="noopener">https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards</a></li>
+            <li>National Institute of Standards and Technology. (2025, December 17). <em>Secure Software Development Framework (SSDF) version 1.2: Initial public draft of SP 800-218r1</em>. <a href="https://csrc.nist.gov/news/2025/draft-ssdf-version-1-2" target="_blank" rel="noopener">https://csrc.nist.gov/news/2025/draft-ssdf-version-1-2</a></li>
+            <li>NextLabs (Malaysia) Sdn Bhd. (n.d.). <em>DevSecOps Engineer</em> [Job advertisement]. Hiredly. Retrieved December 15, 2026, from <a href="https://my.hiredly.com/jobs/jobs-malaysia-nextlabs-malaysia-sdn-bhd-job-devsecops-engineer-6" target="_blank" rel="noopener">https://my.hiredly.com/jobs/jobs-malaysia-nextlabs-malaysia-sdn-bhd-job-devsecops-engineer-6</a></li>
+            <li>OWASP Foundation. (2025). <em>OWASP Top 10:2025</em>. <a href="https://top10.owasp.org/2025/0x00_2025-Introduction/" target="_blank" rel="noopener">https://top10.owasp.org/2025/0x00_2025-Introduction/</a></li>
+            <li>PortSwigger. (n.d.). <em>Web Security Academy</em>. Retrieved December 15, 2026, from <a href="https://portswigger.net/web-security" target="_blank" rel="noopener">https://portswigger.net/web-security</a></li>
+            <li>Rajah &amp; Tann Asia. (2025). <em>Dates of coming into operation of the Personal Data Protection (Amendment) Act 2024</em>. <a href="https://www.rajahtannasia.com/viewpoints/dates-of-coming-into-operation-of-the-personal-data-protection-amendment-act-2024/" target="_blank" rel="noopener">https://www.rajahtannasia.com/viewpoints/dates-of-coming-into-operation-of-the-personal-data-protection-amendment-act-2024/</a></li>
+            <li>Randstad Malaysia. (n.d.-a). <em>Senior Application Security Engineer (AppSec)</em> [Job advertisement]. Retrieved December 15, 2026, from <a href="https://www.randstad.com.my/jobs/senior-application-security-engineer-appsec_kuala-lumpur_47519023/" target="_blank" rel="noopener">https://www.randstad.com.my/jobs/senior-application-security-engineer-appsec_kuala-lumpur_47519023/</a></li>
+            <li>Randstad Malaysia. (n.d.-b). <em>Senior / Lead DevSecOps Engineer</em> [Job advertisement]. Retrieved December 15, 2026, from <a href="https://www.randstad.com.my/jobs/devsecops_kuala-lumpur_46670742" target="_blank" rel="noopener">https://www.randstad.com.my/jobs/devsecops_kuala-lumpur_46670742</a></li>
+            <li>Robert Walters Malaysia. (2026, June 17). <em>Lead Application Security Engineer</em> [Job advertisement]. <a href="https://www.robertwalters.com.my/techtransformation/jobs/cybersecurityinformationsecurity/1897985-lead-application-security-engineer.html" target="_blank" rel="noopener">https://www.robertwalters.com.my/techtransformation/jobs/cybersecurityinformationsecurity/1897985-lead-application-security-engineer.html</a></li>
+            <li>Rose, S., Borchert, O., Mitchell, S., &amp; Connelly, S. (2020). <em>Zero trust architecture</em> (NIST Special Publication 800-207). National Institute of Standards and Technology. <a href="https://csrc.nist.gov/pubs/sp/800/207/final" target="_blank" rel="noopener">https://csrc.nist.gov/pubs/sp/800/207/final</a></li>
+            <li>Souppaya, M., Scarfone, K., &amp; Dodson, D. (2022). <em>Secure Software Development Framework (SSDF) version 1.1: Recommendations for mitigating the risk of software vulnerabilities</em> (NIST Special Publication 800-218). National Institute of Standards and Technology. <a href="https://csrc.nist.gov/projects/ssdf" target="_blank" rel="noopener">https://csrc.nist.gov/projects/ssdf</a></li>
+            <li>Telekom Malaysia. (n.d.). <em>Junior/Senior Security Engineer</em> [Job advertisement]. Hiredly. Retrieved December 15, 2026, from <a href="https://my.hiredly.com/jobs/jobs-malaysia-telekom-malaysia-job-junior-senior-security-engineer" target="_blank" rel="noopener">https://my.hiredly.com/jobs/jobs-malaysia-telekom-malaysia-job-junior-senior-security-engineer</a></li>
+            <li>TNG Digital. (n.d.). <em>Specialist, Application Security</em> [Job advertisement]. Retrieved December 15, 2026, from <a href="https://www.tngdigital.com.my/careers/job/795/" target="_blank" rel="noopener">https://www.tngdigital.com.my/careers/job/795/</a></li>
+            <li>Two95 International. (n.d.). <em>DevSecOps Engineer</em> [Job advertisement]. Workable. Retrieved December 15, 2026, from <a href="https://jobs.workable.com/jobs/fc3d0356-33cd-407d-9ef4-94863ed604a1" target="_blank" rel="noopener">https://jobs.workable.com/jobs/fc3d0356-33cd-407d-9ef4-94863ed604a1</a></li>
+            <li>U.S. Bureau of Labor Statistics. (2026a, November 30). <em>Software developers, quality assurance analysts, and testers</em>. Occupational Outlook Handbook. Retrieved December 19, 2026, from <a href="https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm" target="_blank" rel="noopener">https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm</a></li>
+            <li>U.S. Bureau of Labor Statistics. (2026b, November 30). <em>Information security analysts</em>. Occupational Outlook Handbook. Retrieved December 19, 2026, from <a href="https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm" target="_blank" rel="noopener">https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm</a></li>
+            <li>Veracode. (2026, October 29). <em>Veracode finds first meaningful gain in AI code security since 2025 as average pass rate hits 62%</em> [Press release]. <a href="https://veracode.com/press-release/veracode-finds-first-meaningful-gain-in-ai-code-security-since-2025-as-average-pass-rate-hits-62" target="_blank" rel="noopener">https://veracode.com/press-release/veracode-finds-first-meaningful-gain-in-ai-code-security-since-2025-as-average-pass-rate-hits-62</a></li>
+            <li>Wiz. (2025, November 13). <em>AppSec engineers: Responsibilities, salary, career progression</em>. Wiz Academy. <a href="https://www.wiz.io/academy/application-security/appsec-engineers" target="_blank" rel="noopener">https://www.wiz.io/academy/application-security/appsec-engineers</a></li>
+            <li>Wiz. (2026, April 30). <em>DevSecOps engineer roles and career progression</em>. Wiz Academy. <a href="https://www.wiz.io/academy/cloud-careers/what-is-a-devsecops-engineer" target="_blank" rel="noopener">https://www.wiz.io/academy/cloud-careers/what-is-a-devsecops-engineer</a></li>
+        </ul>
+    </div>
+</section>
+
+
+<!-- ==========================================================
+     CONTACT (clean white section)
+     FILL IN every item marked "fill-me" with your real details.
+     Only share what you are happy for your lecturer and the public to see.
+     ========================================================== -->
+<section id="contact" class="section white">
+    <div class="container">
+        <div class="section-head center reveal">
+            <span class="section-label">Get in touch</span>
+            <h2>Contact</h2>
+            <p class="lead">Open to industrial training opportunities in software development and security teams.</p>
+        </div>
+
+        <div class="contact-layout">
+            <article class="contact-main reveal">
+                <img src="me.png" alt="" class="contact-avatar">
+                <h3>Muhammad Nasrullah bin Arman</h3>
+                <p>Software Development Student &middot; UniSZA</p>
+                <p class="muted">Aspiring Secure Software Developer</p>
+                <!-- FILL IN: put your email in BOTH places below (after mailto: and between the tags) -->
+                <a href="mailto:nsrlarmn2004@gmail.com" class="btn btn-primary">&#9993; nsrlarmn2004@gmail.com</a>
+            </article>
+
+            <div class="contact-links">
+                <h3 class="reveal">Find Me</h3>
+
+                <!-- FILL IN: your LinkedIn profile link and name -->
+                <a class="contact-card reveal" href="https://www.linkedin.com/in/nasrullah-arman-0053a9422/" target="_blank" rel="noopener">
+                    <span class="c-ico c-linkedin">in</span>
+                    <span><b>LinkedIn</b><small>Nasrullah Arman</small></span>
+                    <span class="c-arrow">&nearr;</span>
+                </a>
+
+                <!-- FILL IN: your GitHub profile link and username -->
+                <a class="contact-card reveal" href="https://github.com/nsrlarmn" target="_blank" rel="noopener">
+                    <span class="c-ico c-github">&lt;/&gt;</span>
+                    <span><b>GitHub</b><small>github.com/nsrlarmn</small></span>
+                    <span class="c-arrow">&nearr;</span>
+                </a>
+
+                <a class="contact-card reveal" href="https://nasrularman.unisza.work/" target="_blank" rel="noopener">
+                    <span class="c-ico c-web">&#127760;</span>
+                    <span><b>KariGo (live project)</b><small>nasrularman.unisza.work</small></span>
+                    <span class="c-arrow">&nearr;</span>
+                </a>
+
+                <div class="contact-card static reveal">
+                    <span class="c-ico c-uni">&#127979;</span>
+                    <span><b>University</b><small>Universiti Sultan Zainal Abidin (UniSZA)</small></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>&copy; 2026 Muhammad Nasrullah bin Arman</p>
+        <p>Individual e-Portfolio &middot; CSA30203 Special Topics in Computer Network Security &middot; UniSZA</p>
+        <a href="#home" class="text-link">Back to top &uarr;</a>
+    </div>
+</footer>
+
+<!-- Image viewer used by the project gallery -->
+<dialog class="lightbox" id="lightbox" aria-label="Enlarged screenshot">
+    <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
+    <img src="" alt="">
+    <p class="lightbox-caption"></p>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
